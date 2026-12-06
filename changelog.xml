@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>OzyBridge updates</title>
+    <link>https://ozybridge.com/?changelog</link>
+    <atom:link href="https://ozybridge.com/changelog.xml" rel="self" type="application/rss+xml"/>
+    <description>New devices, fixes and features on OzyBridge.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Simpler EQ editing</title>
+      <link>https://ozybridge.com/?changelog#2026-12-05-simpler-eq</link>
+      <guid isPermaLink="false">2026-12-05-simpler-eq</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• Import an EQ file straight to a slot from the Device page, or drag it onto one
+• Write to slot saves your edits; Upload, Paste and Library only load them first
+• New EQ starts a flat curve in one tap
+• AI Tune and Blend now live on the Easy EQ tab</description>
+      <category>design</category>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>A new homepage and sign-in</title>
+      <link>https://ozybridge.com/?changelog#2026-12-04-front-door</link>
+      <guid isPermaLink="false">2026-12-04-front-door</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• New homepage with Community EQ and the testers who helped build OzyBridge
+• See what a free account adds, then sign in or create one in one click
+• Accounts stay optional: everything still works without one</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Mirage v4: a new look for every page</title>
+      <link>https://ozybridge.com/?changelog#2026-12-03-mirage-v4</link>
+      <guid isPermaLink="false">2026-12-03-mirage-v4</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Mirage v4 restyles the whole site with a calm, matte look. Tonal colour blocks replace borders, headings get a sharper cockpit style, and colour only shows up when it means something: a category tag, the playing slot or a top-rated EQ.
+
+• Cleaner cards and one set of controls on every page
+• Colour-coded tags make cards easy to scan at a glance
+• Phone sheets and touch targets sized for your thumb</description>
+      <category>design</category>
+    </item>
+    <item>
+      <title>Your Library</title>
+      <link>https://ozybridge.com/?changelog#2026-12-03-library</link>
+      <guid isPermaLink="false">2026-12-03-library</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Library is the home for every EQ you make. Open it from the header to find My EQs, My DACs and Community in one place. EQs file themselves by IEM, and you can add your own folders on top.
+
+• Drag EQs into folders, or Duplicate, Move and Delete on the card
+• From Library loads a saved EQ straight into OzyBridge or OzyEQ
+• My DACs lists every DAC you've connected, with its slot names
+• Signed in, your Library syncs across your devices</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Community EQs</title>
+      <link>https://ozybridge.com/?changelog#2026-12-03-community-eqs</link>
+      <guid isPermaLink="false">2026-12-03-community-eqs</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Share your EQs and find what other listeners use. Browse Community EQs by IEM, sort and search, and rate in one click. The best-loved EQs earn silver, gold and crown borders.
+
+• Publish an EQ with a short note and sound tags
+• Rate with Liked it, OK or Nah, and save any EQ to your Library
+• Send to DAC or Open in OzyEQ straight from a card
+• Community EQs show up beside the IEM you search in OzyEQ</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>AI Tune</title>
+      <link>https://ozybridge.com/?changelog#2026-12-03-ai-tune</link>
+      <guid isPermaLink="false">2026-12-03-ai-tune</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Tell OzyBridge what you want to hear, like &quot;less shouty vocals&quot; or &quot;a touch more air&quot;. AI Tune turns your words into an EQ change and shows it on the graph first, so you can listen and decide before anything changes.
+
+• Describe a sound change in words, then Generate EQ to preview it
+• Apply keeps your bands, never makes it louder, and Undo brings it back
+• 150 AI Tune requests a month
+• Blend has its own card, right under AI Tune</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Blind A/B, Blend &amp; new-EQ alerts</title>
+      <link>https://ozybridge.com/?changelog#2026-12-03-blind-ab-blend-eq-alerts</link>
+      <guid isPermaLink="false">2026-12-03-blind-ab-blend-eq-alerts</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• Blind A/B: compare two DAC slots as X and Y, then see which one you picked
+• Blend: AutoEQ to the bass, mids and treble of different IEMs or targets
+• New-EQ alerts on your favourite IEMs, with an off switch in Account</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Ozy Plus trial</title>
+      <link>https://ozybridge.com/?changelog#2026-12-03-plus-trial</link>
+      <guid isPermaLink="false">2026-12-03-plus-trial</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• Every account starts with a 14-day Ozy Plus trial
+• After the trial nothing is deleted, and writing EQ to your DAC stays free
+• The new Plus page shows what Free and Plus include</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Save &amp; Apply</title>
+      <link>https://ozybridge.com/?changelog#2026-12-03-save-apply</link>
+      <guid isPermaLink="false">2026-12-03-save-apply</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• One Save &amp; Apply button that pulses when you have unsaved changes
+• Switching slots with unsaved changes asks to Save Now or Discard
+• Import and Export are back in Easy EQ</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Easy EQ</title>
+      <link>https://ozybridge.com/?changelog#2026-12-02-easy-eq</link>
+      <guid isPermaLink="false">2026-12-02-easy-eq</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Not sure what a Q or a shelf is? Easy EQ gives you five plain sliders that do the maths for you. Beginners can start there, and Advanced EQ is one tap away whenever you want every band.
+
+• Five simple sliders: Bass, Warmth, Vocals, Brightness and Air
+• Sliders move in fine 0.1 dB steps
+• Switch between Easy EQ and Advanced EQ above your bands
+• Advanced EQ adds Number Mode and Slider Mode for gain and Q</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Beginner or Advanced, with a guided first EQ</title>
+      <link>https://ozybridge.com/?changelog#2026-12-02-beginner-tutorial</link>
+      <guid isPermaLink="false">2026-12-02-beginner-tutorial</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• Pick Beginner or Advanced after you sign in, and change it any time
+• Beginner mode gets a step-by-step guide to your first EQ
+• Replay the guide any time with the Tutorial button</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Tighter phone layout</title>
+      <link>https://ozybridge.com/?changelog#2026-12-02-phone-layout</link>
+      <guid isPermaLink="false">2026-12-02-phone-layout</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• One-row device bar, an EQ ON/OFF button and shorter buttons
+• IEM search opens full screen and asks which reviewer's graph to use
+• Download EQ sits right on the AutoEQ screen
+• IEM search and AutoEQ share one Graph Search &amp; AutoEQ card</description>
+      <category>design</category>
+    </item>
+    <item>
+      <title>Accounts</title>
+      <link>https://ozybridge.com/?changelog#2026-12-01-accounts</link>
+      <guid isPermaLink="false">2026-12-01-accounts</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Sign in, and your EQ work follows you. Accounts are optional: everything still works signed out, but signed in, your presets, slot names and DACs sync between your browsers.
+
+• Sign in with Google, Discord or email and password
+• Presets, slot names and My DACs sync when you're signed in
+• Download all your data or delete your account any time
+• New Privacy and Terms pages</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Send to DAC from OzyEQ</title>
+      <link>https://ozybridge.com/?changelog#2026-12-01-send-to-dac</link>
+      <guid isPermaLink="false">2026-12-01-send-to-dac</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• Send to DAC writes your OzyEQ curve to your DAC in one click
+• Picking an IEM plots it at once; swap reviewers right from the graph
+• Faster search: reviewer databases load in the background
+• Star your favourite IEMs and load them in one click</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Device pages and backups</title>
+      <link>https://ozybridge.com/?changelog#2026-12-01-device-pages</link>
+      <guid isPermaLink="false">2026-12-01-device-pages</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• Browse every supported DAC with its tier, what works and full specs
+• Back up all of a DAC's slots and restore them in one go
+• Slots show the name of the EQ you last saved to them</description>
+      <category>devices</category>
+    </item>
+    <item>
+      <title>Sleeker controls</title>
+      <link>https://ozybridge.com/?changelog#2026-12-01-sleeker-controls</link>
+      <guid isPermaLink="false">2026-12-01-sleeker-controls</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• Bolder buttons with depth in light and dark mode
+• Side panels fold away on desktop; EQ thumbnails are bigger
+• Every curve shows in the graph legend at once
+• Messages appear at the top, out of the way of your controls</description>
+      <category>design</category>
+    </item>
+    <item>
+      <title>JM-1 tilt and bass</title>
+      <link>https://ozybridge.com/?changelog#2026-11-30-jm1-tilt-bass</link>
+      <guid isPermaLink="false">2026-11-30-jm1-tilt-bass</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• Tilt and bass controls appear when the JM-1 target is on
+• AutoEQ matches the adjusted JM-1 curve</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Smarter OzyEQ layout</title>
+      <link>https://ozybridge.com/?changelog#2026-11-30-ozyeq-layout</link>
+      <guid isPermaLink="false">2026-11-30-ozyeq-layout</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• A cleaner, more compact layout, a right-sized graph and refreshed buttons
+• Auto file names like Blessing 3 to Harman 2019 - 10 band.txt, or type your own
+• Device limits keep your EQ within your DAC's bands, filters and ranges
+• If your EQ doesn't fit, rerun AutoEQ for that device or start fresh</description>
+      <category>design</category>
+    </item>
+    <item>
+      <title>B&amp;K 5128 measurements</title>
+      <link>https://ozybridge.com/?changelog#2026-11-30-5128-marks</link>
+      <guid isPermaLink="false">2026-11-30-5128-marks</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• Search includes 5128 measurements, tagged 5128 alongside the usual 711 graphs
+• 5128 targets such as JM-1 are tagged too
+• A note warns you when the graph mixes 711 and 5128 curves</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Tidier EQ panel</title>
+      <link>https://ozybridge.com/?changelog#2026-11-30-eq-panel</link>
+      <guid isPermaLink="false">2026-11-30-eq-panel</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• Import and export sit with your bands, with one Paste button
+• All bands show at once, with a clear Edit and Save row
+• Re-read slots for DACs that keep saved copies
+• Phones show slot actions as a grid, so the EQ thumbnail is bigger</description>
+      <category>design</category>
+    </item>
+    <item>
+      <title>Elite picks</title>
+      <link>https://ozybridge.com/?changelog#2026-11-29-oz-picks</link>
+      <guid isPermaLink="false">2026-11-29-oz-picks</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• OZ marks the DACs we recommend most</description>
+      <category>devices</category>
+      <category>design</category>
+    </item>
+    <item>
+      <title>Graph tools and AutoEQ without panels</title>
+      <link>https://ozybridge.com/?changelog#2026-11-28-no-side-panels</link>
+      <guid isPermaLink="false">2026-11-28-no-side-panels</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• Graph tools and target curves sit right on screen, no panels to open
+• AutoEQ and import are on screen too
+• Redo sits next to Undo</description>
+      <category>design</category>
+    </item>
+    <item>
+      <title>Click a slot to play it, hold to save</title>
+      <link>https://ozybridge.com/?changelog#2026-11-28-hold-to-save-headroom</link>
+      <guid isPermaLink="false">2026-11-28-hold-to-save-headroom</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• Click a slot to play it, hold it to save your curve
+• New Headroom control to prevent clipping, starting with the Qudelix 5K+</description>
+      <category>feature</category>
+      <category>devices</category>
+    </item>
+    <item>
+      <title>New layout for connected DACs</title>
+      <link>https://ozybridge.com/?changelog#2026-11-28-app-layout</link>
+      <guid isPermaLink="false">2026-11-28-app-layout</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• New default layout when a DAC is connected
+• Phones get tabs, a pinned graph and the Save button under your thumb
+• Simpler AutoEQ: pick your IEM and a target, then Match</description>
+      <category>design</category>
+    </item>
+    <item>
+      <title>Qudelix 5K+ support</title>
+      <link>https://ozybridge.com/?changelog#2026-11-28-qudelix-5k-plus</link>
+      <guid isPermaLink="false">2026-11-28-qudelix-5k-plus</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• Full EQ editing over USB, including 30-band mode
+• Save to all 20 custom presets on the device</description>
+      <category>devices</category>
+    </item>
+    <item>
+      <title>Denser layout, floating messages</title>
+      <link>https://ozybridge.com/?changelog#2026-11-27-pro-density</link>
+      <guid isPermaLink="false">2026-11-27-pro-density</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• Denser layout that fits more on screen
+• Messages float over the page instead of pushing it down</description>
+      <category>design</category>
+    </item>
+    <item>
+      <title>Instant page changes, steadier header</title>
+      <link>https://ozybridge.com/?changelog#2026-11-27-instant-pages</link>
+      <guid isPermaLink="false">2026-11-27-instant-pages</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• Instant page changes with a steady header</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Sharper look, bigger touch targets</title>
+      <link>https://ozybridge.com/?changelog#2026-11-27-mirage-revamped</link>
+      <guid isPermaLink="false">2026-11-27-mirage-revamped</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• Sharper, more consistent look across the site
+• Bigger touch targets and better contrast in both themes</description>
+      <category>design</category>
+    </item>
+    <item>
+      <title>Simpler device test</title>
+      <link>https://ozybridge.com/?changelog#2026-11-26-device-test</link>
+      <guid isPermaLink="false">2026-11-26-device-test</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• Device test sends its report on its own
+• Clear result at the end of every test</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>A/B listen between two slots</title>
+      <link>https://ozybridge.com/?changelog#2026-11-26-ab</link>
+      <guid isPermaLink="false">2026-11-26-ab</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• Switch between two slots with one click or the X key while you listen</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>What's new page and RSS</title>
+      <link>https://ozybridge.com/?changelog#2026-11-26-whats-new</link>
+      <guid isPermaLink="false">2026-11-26-whats-new</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• This page, also available as an RSS feed</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Five more WalkPlay dongles can write EQ</title>
+      <link>https://ozybridge.com/?changelog#2026-11-26-walkplay-v</link>
+      <guid isPermaLink="false">2026-11-26-walkplay-v</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• Five more WalkPlay dongles can write EQ
+• Stricter rules for the H, V and R tier marks</description>
+      <category>devices</category>
+    </item>
+    <item>
+      <title>Questyle MEX writes</title>
+      <link>https://ozybridge.com/?changelog#2026-11-26-questyle-mex</link>
+      <guid isPermaLink="false">2026-11-26-questyle-mex</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• Questyle MEX writes EQ reliably</description>
+      <category>devices</category>
+    </item>
+    <item>
+      <title>OzyBridge in 11 languages</title>
+      <link>https://ozybridge.com/?changelog#2026-11-25-languages</link>
+      <guid isPermaLink="false">2026-11-25-languages</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• Every page translated into 11 languages, pick yours from the header</description>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>HiBy W4 and Fosi DS3</title>
+      <link>https://ozybridge.com/?changelog#2026-11-25-fosi-hiby</link>
+      <guid isPermaLink="false">2026-11-25-fosi-hiby</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• HiBy W4 parametric EQ support
+• Fosi DS3 gets all filter types and 32 bands</description>
+      <category>devices</category>
+    </item>
+    <item>
+      <title>New look and ozybridge.com</title>
+      <link>https://ozybridge.com/?changelog#2026-11-25-new-site</link>
+      <guid isPermaLink="false">2026-11-25-new-site</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>• OzyBridge now lives at ozybridge.com
+• New landing page with device search
+• One-tap OzyEQ install on Android</description>
+      <category>design</category>
+    </item>
+  </channel>
+</rss>
