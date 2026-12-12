@@ -1,0 +1,1 @@
+.done-swap{gap:inherit;place-items:center;display:inline-grid}.done-swap__idle,.done-swap__done{justify-content:center;align-items:center;gap:inherit;grid-area:1/1;display:inline-flex}.done-swap__done,.done-swap[data-done] .done-swap__idle{visibility:hidden}.done-swap[data-done] .done-swap__done{visibility:visible}

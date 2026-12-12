@@ -1,0 +1,1 @@
+var e=`com.ozybridge.app://auth-callback`;async function t(e){throw Error(`Native auth browser unavailable`)}async function n(e,t){throw Error(`Native file saver unavailable`)}function r(){return null}function i(){return null}function a(){return null}export{t as a,i,a as n,n as o,r,e as t};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./jsx-runtime-Am8b9ysO.js";import{Verify as n}from"./Verify-B8fiHFAo.js";var r=e(),i=t();function a(){return(0,r.useEffect)(()=>{let e=new URL(location.href);e.searchParams.delete(`probe`),e.searchParams.set(`verify`,``),history.replaceState(null,``,e.pathname+e.search+e.hash)},[]),(0,i.jsx)(n,{})}export{a as Probe};
