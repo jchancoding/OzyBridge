@@ -1,0 +1,1080 @@
+{
+  "generatedAt": "2026-12-19T03:14:09.099Z",
+  "routes": {
+    "home": {
+      "v": "716ffb0335",
+      "title": "OzyBridge · Browser EQ & USB DAC Control",
+      "description": "Read, edit, back up, and write parametric EQ to supported USB DACs from Chrome or Edge. Build, compare, and share EQs in OzyEQ on any device.",
+      "alt": "The OzyBridge Acoustic Alchemy Guildhall homepage in Cozy Twilight lighting with interactive audio craft stations and Community EQ Board.",
+      "url": "https://ozybridge.com/",
+      "image": "https://ozybridge.com/og/home.png?v=716ffb0335"
+    },
+    "eq": {
+      "v": "ee4a05c778",
+      "title": "OzyEQ · Build, compare and share EQs",
+      "description": "Overlay Squiglink measurements and targets, fit an EQ with AutoEQ, then export it or share a live EQ link. Works on any phone or computer.",
+      "alt": "OzyEQ frequency response graph with IEM measurements, target curve, and parametric EQ band controls.",
+      "url": "https://ozybridge.com/eq/",
+      "image": "https://ozybridge.com/og/eq.png?v=ee4a05c778"
+    },
+    "community": {
+      "v": "612df1644a",
+      "title": "Community EQ Board · OzyBridge",
+      "description": "Browse community parametric EQs with live curve previews, filter by IEM or tone tags, and send any tuning straight to your USB DAC.",
+      "alt": "OzyBridge Community EQ Board showing community parametric EQ cards with frequency response previews and tone tags.",
+      "url": "https://ozybridge.com/community/",
+      "image": "https://ozybridge.com/og/community.png?v=612df1644a"
+    },
+    "packs": {
+      "v": "69ffb6d545",
+      "title": "Guild Packs · OzyBridge",
+      "description": "Discover adventurer Gear Packs, equipped USB DAC and IEM loadouts, weekly Tavern Chalkboard picks, and Gear Twins on OzyBridge.",
+      "alt": "OzyBridge Guild Packs showcase with adventurer Gear Pack cards, equipped loadouts, and Tavern Chalkboard.",
+      "url": "https://ozybridge.com/packs/",
+      "image": "https://ozybridge.com/og/packs.png?v=69ffb6d545"
+    },
+    "devices": {
+      "v": "8c759fef0f",
+      "title": "Supported Devices · OzyBridge",
+      "description": "See every USB DAC and dongle supported by OzyBridge, with hardware verification tiers, band limits, filter types, and live controls.",
+      "alt": "OzyBridge Supported Devices directory listing verified USB DACs and dongles with tier badges and PEQ specs.",
+      "url": "https://ozybridge.com/devices/",
+      "image": "https://ozybridge.com/og/devices.png?v=8c759fef0f"
+    },
+    "guides": {
+      "v": "df4b5445ab",
+      "title": "EQ Guides · OzyBridge",
+      "description": "Practical quickstarts and audio craft guides for parametric EQ, frequency response targets, AutoEQ fitting, and DAC slot backups.",
+      "alt": "OzyBridge EQ Guides page with quickstarts and practical parametric EQ lessons.",
+      "url": "https://ozybridge.com/guides/",
+      "image": "https://ozybridge.com/og/guides.png?v=df4b5445ab"
+    },
+    "library": {
+      "v": "bc6d6cb883",
+      "title": "My Library & Gear Pack · OzyBridge",
+      "description": "Organize local and synced EQ presets, mount an AutoEQ folder, and track your USB DACs, IEMs, and headphones in your Gear Pack.",
+      "alt": "OzyBridge My Library vault with EQ preset folders and Gear Pack equipment showcase.",
+      "url": "https://ozybridge.com/library/",
+      "image": "https://ozybridge.com/og/library.png?v=bc6d6cb883"
+    },
+    "verify": {
+      "v": "e32b83f467",
+      "title": "Device Test · OzyBridge",
+      "description": "A guided safety check of your USB DAC’s EQ: read it, verify supported limits, and restore your slots cleanly to help add support.",
+      "alt": "The OzyBridge Device Test page showing guided safety steps for USB DAC verification.",
+      "url": "https://ozybridge.com/verify/",
+      "image": "https://ozybridge.com/og/verify.png?v=e32b83f467"
+    },
+    "changelog": {
+      "v": "fd41cc251a",
+      "title": "What’s New · OzyBridge",
+      "description": "New supported USB DACs, OzyEQ features, and design updates to OzyBridge, newest first.",
+      "alt": "The OzyBridge What’s New changelog page, grouped by date.",
+      "url": "https://ozybridge.com/changelog/",
+      "image": "https://ozybridge.com/og/changelog.png?v=fd41cc251a"
+    },
+    "feedback": {
+      "v": "2de7e7cd44",
+      "title": "Feedback · OzyBridge",
+      "description": "Report a bug, request a USB DAC, or suggest an improvement for OzyBridge and OzyEQ.",
+      "alt": "The OzyBridge feedback form for bug reports, device requests, and suggestions.",
+      "url": "https://ozybridge.com/feedback/",
+      "image": "https://ozybridge.com/og/feedback.png?v=2de7e7cd44"
+    }
+  },
+  "devices": {
+    "aful-ember-01": {
+      "v": "9979b663e7",
+      "name": "AFUL EMBER",
+      "vendor": "AFUL",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -48,
+      "gainMax": 24,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/aful-ember-01.png?v=9979b663e7"
+    },
+    "cayin-ru3": {
+      "v": "64dd734271",
+      "name": "Cayin RU3",
+      "vendor": "Cayin",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC",
+        "LPF",
+        "HPF"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/cayin-ru3.png?v=64dd734271"
+    },
+    "crinear-protocol-max": {
+      "v": "58562bc94c",
+      "name": "CrinEar Protocol Max",
+      "vendor": "CrinEar",
+      "tier": "V",
+      "bands": 10,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -10,
+      "gainMax": 10,
+      "preamp": false,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/crinear-protocol-max.png?v=58562bc94c"
+    },
+    "crinear-protocol-micro": {
+      "v": "7f15881aa2",
+      "name": "CrinEar Protocol Micro",
+      "vendor": "CrinEar",
+      "tier": "H",
+      "bands": 8,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -48,
+      "gainMax": 24,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/crinear-protocol-micro.png?v=7f15881aa2"
+    },
+    "ddhifi-dsp-cable-memory": {
+      "v": "7010a83eb9",
+      "name": "ddHiFi DSP Cable - Memory",
+      "vendor": "ddHiFi",
+      "tier": "V",
+      "bands": 8,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -10,
+      "gainMax": 10,
+      "preamp": false,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/ddhifi-dsp-cable-memory.png?v=7010a83eb9"
+    },
+    "epz-tp35-pro": {
+      "v": "b4966ec5f6",
+      "name": "EPZ TP35 Pro",
+      "vendor": "EPZ",
+      "tier": "V",
+      "bands": 10,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -10,
+      "gainMax": 10,
+      "preamp": false,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/epz-tp35-pro.png?v=b4966ec5f6"
+    },
+    "fiio-btr13": {
+      "v": "05416b89bb",
+      "name": "FiiO BTR13",
+      "vendor": "FiiO",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "PK"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/fiio-btr13.png?v=05416b89bb"
+    },
+    "fiio-btr17": {
+      "v": "79b0a72acf",
+      "name": "FiiO BTR17",
+      "vendor": "FiiO",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": true,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/fiio-btr17.png?v=79b0a72acf"
+    },
+    "fiio-btr25": {
+      "v": "7f874e4c30",
+      "name": "FiiO BTR25",
+      "vendor": "FiiO",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/fiio-btr25.png?v=7f874e4c30"
+    },
+    "fiio-ja11": {
+      "v": "da67243f44",
+      "name": "FiiO JA11",
+      "vendor": "FiiO",
+      "tier": "R",
+      "bands": 5,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": true,
+      "image": "https://ozybridge.com/og/device/fiio-ja11.png?v=da67243f44"
+    },
+    "fiio-k13-r2r": {
+      "v": "0fff1d2bb8",
+      "name": "FiiO K13 R2R",
+      "vendor": "FiiO",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC"
+      ],
+      "gainMin": -24,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/fiio-k13-r2r.png?v=0fff1d2bb8"
+    },
+    "fiio-ka15": {
+      "v": "b3090a3fc7",
+      "name": "FiiO KA15",
+      "vendor": "FiiO",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/fiio-ka15.png?v=b3090a3fc7"
+    },
+    "fiio-ka17": {
+      "v": "f3d926e907",
+      "name": "FiiO KA17",
+      "vendor": "FiiO",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC"
+      ],
+      "gainMin": -24,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": true,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/fiio-ka17.png?v=f3d926e907"
+    },
+    "fiio-qx11": {
+      "v": "b8ca658cda",
+      "name": "FiiO QX11",
+      "vendor": "FiiO",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC"
+      ],
+      "gainMin": -24,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/fiio-qx11.png?v=b8ca658cda"
+    },
+    "fiio-qx13": {
+      "v": "f14f082e97",
+      "name": "FiiO QX13",
+      "vendor": "FiiO",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC"
+      ],
+      "gainMin": -24,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": true,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/fiio-qx13.png?v=f14f082e97"
+    },
+    "fosi-audio-ds3": {
+      "v": "b5c13c1ccf",
+      "name": "Fosi Audio DS3",
+      "vendor": "Fosi Audio",
+      "tier": "H",
+      "bands": 8,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC",
+        "LPF",
+        "HPF",
+        "BPF",
+        "BS",
+        "NT",
+        "AP",
+        "CQ"
+      ],
+      "gainMin": -30,
+      "gainMax": 30,
+      "preamp": true,
+      "oz": true,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/fosi-audio-ds3.png?v=b5c13c1ccf"
+    },
+    "hiby-w4": {
+      "v": "2acb66ef1c",
+      "name": "HiBy W4",
+      "vendor": "HiBy",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC"
+      ],
+      "gainMin": -9,
+      "gainMax": 9,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/hiby-w4.png?v=2acb66ef1c"
+    },
+    "dc04u": {
+      "v": "40c4710452",
+      "name": "iBasso DC04 Ultra",
+      "vendor": "iBasso",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC",
+        "LPF",
+        "HPF",
+        "BPF",
+        "AP"
+      ],
+      "gainMin": -48,
+      "gainMax": 24,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/dc04u.png?v=40c4710452"
+    },
+    "jadeaudio-jiezi": {
+      "v": "48a9821bbe",
+      "name": "JadeAudio JIEZI",
+      "vendor": "JadeAudio",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC"
+      ],
+      "gainMin": -22.4,
+      "gainMax": 15,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/jadeaudio-jiezi.png?v=48a9821bbe"
+    },
+    "jcally-galaxy-sonata": {
+      "v": "6bbce0e900",
+      "name": "JCALLY Galaxy Sonata",
+      "vendor": "JCALLY",
+      "tier": "R",
+      "bands": 10,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC",
+        "LPF",
+        "HPF"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": true,
+      "image": "https://ozybridge.com/og/device/jcally-galaxy-sonata.png?v=6bbce0e900"
+    },
+    "kinera-celest-usb-celest-audio": {
+      "v": "52039eb642",
+      "name": "Kinera Celest (USB Celest Audio)",
+      "vendor": "Kinera",
+      "tier": "H",
+      "bands": 8,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -48,
+      "gainMax": 24,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/kinera-celest-usb-celest-audio.png?v=52039eb642"
+    },
+    "kiwi-ears-s-link": {
+      "v": "9129f0bb74",
+      "name": "Kiwi Ears S-Link",
+      "vendor": "Kiwi",
+      "tier": "R",
+      "bands": 5,
+      "filterTypes": [
+        "PK"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": false,
+      "oz": false,
+      "readOnly": true,
+      "image": "https://ozybridge.com/og/device/kiwi-ears-s-link.png?v=9129f0bb74"
+    },
+    "kt-0211l-kiwi-ears-allegro-pro-tangzu-wan-er": {
+      "v": "396d25fafb",
+      "name": "KT_0211L (Kiwi Ears Allegro PRO, Tangzu Wan'Er, Tangzu Yu Xuan Ji USB-C, TRN T2 Pro USB-C cable)",
+      "vendor": "KT_0211L",
+      "tier": "H",
+      "bands": 5,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -48,
+      "gainMax": 24,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/kt-0211l-kiwi-ears-allegro-pro-tangzu-wan-er.png?v=396d25fafb"
+    },
+    "moondrop-ag-rays": {
+      "v": "150a73de26",
+      "name": "MOONDROP AG Rays",
+      "vendor": "MOONDROP",
+      "tier": "R",
+      "bands": 8,
+      "filterTypes": [
+        "PK"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": false,
+      "oz": false,
+      "readOnly": true,
+      "image": "https://ozybridge.com/og/device/moondrop-ag-rays.png?v=150a73de26"
+    },
+    "moondrop-dawn-pro2": {
+      "v": "ab2ff84f18",
+      "name": "MOONDROP DAWN PRO2",
+      "vendor": "MOONDROP",
+      "tier": "H",
+      "bands": 8,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -48,
+      "gainMax": 24,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/moondrop-dawn-pro2.png?v=ab2ff84f18"
+    },
+    "moondrop-deco-audio-system": {
+      "v": "8b50e3a90c",
+      "name": "MOONDROP Deco Audio System",
+      "vendor": "MOONDROP",
+      "tier": "R",
+      "bands": 8,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": false,
+      "oz": false,
+      "readOnly": true,
+      "image": "https://ozybridge.com/og/device/moondrop-deco-audio-system.png?v=8b50e3a90c"
+    },
+    "moondrop-dha15": {
+      "v": "f1cbd5a3f2",
+      "name": "MOONDROP DHA15",
+      "vendor": "MOONDROP",
+      "tier": "R",
+      "bands": 8,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": false,
+      "oz": false,
+      "readOnly": true,
+      "image": "https://ozybridge.com/og/device/moondrop-dha15.png?v=f1cbd5a3f2"
+    },
+    "moondrop-echo-a": {
+      "v": "2a8843bdcb",
+      "name": "MOONDROP Echo A",
+      "vendor": "MOONDROP",
+      "tier": "R",
+      "bands": 8,
+      "filterTypes": [
+        "PK"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": false,
+      "oz": false,
+      "readOnly": true,
+      "image": "https://ozybridge.com/og/device/moondrop-echo-a.png?v=2a8843bdcb"
+    },
+    "moondrop-freedsp-mini": {
+      "v": "821d9f269c",
+      "name": "MOONDROP FreeDSP Mini",
+      "vendor": "MOONDROP",
+      "tier": "R",
+      "bands": 8,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": false,
+      "oz": false,
+      "readOnly": true,
+      "image": "https://ozybridge.com/og/device/moondrop-freedsp-mini.png?v=821d9f269c"
+    },
+    "moondrop-freedsp-pro": {
+      "v": "99d7ba9ba3",
+      "name": "MOONDROP FreeDSP Pro",
+      "vendor": "MOONDROP",
+      "tier": "R",
+      "bands": 8,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": false,
+      "oz": false,
+      "readOnly": true,
+      "image": "https://ozybridge.com/og/device/moondrop-freedsp-pro.png?v=99d7ba9ba3"
+    },
+    "moondrop-inn-deco75-dh-audio": {
+      "v": "1fab9d6829",
+      "name": "MOONDROP INN Deco75-DH Audio",
+      "vendor": "MOONDROP",
+      "tier": "R",
+      "bands": 8,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": false,
+      "oz": false,
+      "readOnly": true,
+      "image": "https://ozybridge.com/og/device/moondrop-inn-deco75-dh-audio.png?v=1fab9d6829"
+    },
+    "moondrop-marigold": {
+      "v": "a60a9d0c51",
+      "name": "MOONDROP Marigold",
+      "vendor": "MOONDROP",
+      "tier": "R",
+      "bands": 8,
+      "filterTypes": [
+        "PK"
+      ],
+      "gainMin": -10,
+      "gainMax": 10,
+      "preamp": false,
+      "oz": false,
+      "readOnly": true,
+      "image": "https://ozybridge.com/og/device/moondrop-marigold.png?v=a60a9d0c51"
+    },
+    "moondrop-moonriver-3": {
+      "v": "1589cf4595",
+      "name": "MOONDROP MOONRIVER 3",
+      "vendor": "MOONDROP",
+      "tier": "H",
+      "bands": 8,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/moondrop-moonriver-3.png?v=1589cf4595"
+    },
+    "moondrop-position": {
+      "v": "f895338a2b",
+      "name": "MOONDROP Position",
+      "vendor": "MOONDROP",
+      "tier": "H",
+      "bands": 8,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -18,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/moondrop-position.png?v=f895338a2b"
+    },
+    "moondrop-rays": {
+      "v": "fd5c22edd2",
+      "name": "MOONDROP Rays",
+      "vendor": "MOONDROP",
+      "tier": "H",
+      "bands": 8,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/moondrop-rays.png?v=fd5c22edd2"
+    },
+    "neutron-hifi-dac-v1": {
+      "v": "b44618bd92",
+      "name": "Neutron HiFi DAC V1",
+      "vendor": "Neutron HiFi",
+      "tier": "R",
+      "bands": 10,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC",
+        "LPF",
+        "HPF",
+        "BPF",
+        "BS"
+      ],
+      "gainMin": -10,
+      "gainMax": 10,
+      "preamp": true,
+      "oz": false,
+      "readOnly": true,
+      "image": "https://ozybridge.com/og/device/neutron-hifi-dac-v1.png?v=b44618bd92"
+    },
+    "nicehck-octave": {
+      "v": "6282dc66f4",
+      "name": "NiceHCK Octave",
+      "vendor": "NiceHCK",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -48,
+      "gainMax": 24,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/nicehck-octave.png?v=6282dc66f4"
+    },
+    "qudelix-5k-plus": {
+      "v": "754f3a5ec6",
+      "name": "Qudelix 5K+",
+      "vendor": "Qudelix",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC",
+        "LPF",
+        "HPF"
+      ],
+      "gainMin": -30,
+      "gainMax": 30,
+      "preamp": true,
+      "oz": true,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/qudelix-5k-plus.png?v=754f3a5ec6"
+    },
+    "questyle-mex": {
+      "v": "ce18ee1ced",
+      "name": "Questyle MEX",
+      "vendor": "Questyle",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": true,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/questyle-mex.png?v=ce18ee1ced"
+    },
+    "simgot-dew1-ultra": {
+      "v": "043dc2d972",
+      "name": "SIMGOT DEW1 Ultra",
+      "vendor": "SIMGOT",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/simgot-dew1-ultra.png?v=043dc2d972"
+    },
+    "simgot-dew4-ultra": {
+      "v": "c925cb9fc6",
+      "name": "SIMGOT DEW4 Ultra",
+      "vendor": "SIMGOT",
+      "tier": "H",
+      "bands": 8,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/simgot-dew4-ultra.png?v=c925cb9fc6"
+    },
+    "simgot-eg280": {
+      "v": "1bccb0a29d",
+      "name": "SIMGOT EG280",
+      "vendor": "SIMGOT",
+      "tier": "H",
+      "bands": 8,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -48,
+      "gainMax": 24,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/simgot-eg280.png?v=1bccb0a29d"
+    },
+    "snowsky-melody": {
+      "v": "48fac4798f",
+      "name": "SNOWSKY Melody",
+      "vendor": "SNOWSKY",
+      "tier": "V",
+      "bands": 10,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/snowsky-melody.png?v=48fac4798f"
+    },
+    "snowsky-retro-nano": {
+      "v": "eab2d64e6f",
+      "name": "SNOWSKY RETRO NANO",
+      "vendor": "SNOWSKY",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/snowsky-retro-nano.png?v=eab2d64e6f"
+    },
+    "snowsky-tiny-a": {
+      "v": "0ed2c591aa",
+      "name": "SNOWSKY Tiny A",
+      "vendor": "SNOWSKY",
+      "tier": "V",
+      "bands": 10,
+      "filterTypes": [
+        "PK",
+        "LSC",
+        "HSC"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/snowsky-tiny-a.png?v=0ed2c591aa"
+    },
+    "tanchjim-bunny-g": {
+      "v": "898712134a",
+      "name": "TANCHJIM BUNNY G",
+      "vendor": "TANCHJIM",
+      "tier": "H",
+      "bands": 8,
+      "filterTypes": [
+        "PK"
+      ],
+      "gainMin": -10,
+      "gainMax": 10,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/tanchjim-bunny-g.png?v=898712134a"
+    },
+    "tanchjim-ola-ii": {
+      "v": "2cf20e1b8f",
+      "name": "TANCHJIM OLA II",
+      "vendor": "TANCHJIM",
+      "tier": "H",
+      "bands": 8,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -48,
+      "gainMax": 24,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/tanchjim-ola-ii.png?v=2cf20e1b8f"
+    },
+    "tanchjim-space-ii": {
+      "v": "98690cab73",
+      "name": "TANCHJIM SPACE II",
+      "vendor": "TANCHJIM",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -48,
+      "gainMax": 24,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/tanchjim-space-ii.png?v=98690cab73"
+    },
+    "tanchjim-space-pro": {
+      "v": "086185d354",
+      "name": "TANCHJIM SPACE PRO",
+      "vendor": "TANCHJIM",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "PK"
+      ],
+      "gainMin": -10,
+      "gainMax": 10,
+      "preamp": false,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/tanchjim-space-pro.png?v=086185d354"
+    },
+    "tanchjim-space-pro-at": {
+      "v": "29df1ccc68",
+      "name": "TANCHJIM SPACE PRO AT",
+      "vendor": "TANCHJIM",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -48,
+      "gainMax": 24,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/tanchjim-space-pro-at.png?v=29df1ccc68"
+    },
+    "tanchjim-stargate-ii": {
+      "v": "a99c6ff7d4",
+      "name": "TANCHJIM STARGATE II",
+      "vendor": "TANCHJIM",
+      "tier": "V",
+      "bands": 8,
+      "filterTypes": [
+        "PK"
+      ],
+      "gainMin": -10,
+      "gainMax": 10,
+      "preamp": false,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/tanchjim-stargate-ii.png?v=a99c6ff7d4"
+    },
+    "trn-black-pearl-te-c": {
+      "v": "52522af928",
+      "name": "TRN Black Pearl",
+      "vendor": "TRN",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -48,
+      "gainMax": 24,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/trn-black-pearl-te-c.png?v=52522af928"
+    },
+    "truthear-keyx": {
+      "v": "7c63f67b4f",
+      "name": "Truthear KEYX",
+      "vendor": "Truthear",
+      "tier": "H",
+      "bands": 7,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -48,
+      "gainMax": 24,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/truthear-keyx.png?v=7c63f67b4f"
+    },
+    "veclan-odo-plus": {
+      "v": "99f15594de",
+      "name": "Veclan ODO+",
+      "vendor": "Veclan",
+      "tier": "R",
+      "bands": 5,
+      "filterTypes": [
+        "PK"
+      ],
+      "gainMin": -12,
+      "gainMax": 12,
+      "preamp": false,
+      "oz": false,
+      "readOnly": true,
+      "image": "https://ozybridge.com/og/device/veclan-odo-plus.png?v=99f15594de"
+    },
+    "whizzer-da6-pro": {
+      "v": "a3ebf01963",
+      "name": "Whizzer DA6 Pro",
+      "vendor": "Whizzer",
+      "tier": "H",
+      "bands": 10,
+      "filterTypes": [
+        "LSC",
+        "PK",
+        "HSC"
+      ],
+      "gainMin": -48,
+      "gainMax": 12,
+      "preamp": true,
+      "oz": false,
+      "readOnly": false,
+      "image": "https://ozybridge.com/og/device/whizzer-da6-pro.png?v=a3ebf01963"
+    }
+  }
+}

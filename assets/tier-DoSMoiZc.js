@@ -1,0 +1,1 @@
+function e(e){return!e||e.untested||e.readOnly?`none`:e.dataVerified?`data`:`hardware`}function t(t,n=!1){return e(n?{...t,readOnly:!0}:t)}var n={hardware:`H`,data:`V`,none:`R`};export{t as n,n as t};
