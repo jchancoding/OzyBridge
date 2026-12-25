@@ -1,0 +1,1 @@
+import"./nativeApp-MP4xMGn8.js";function e(e,t){let n=URL.createObjectURL(t),r=document.createElement(`a`);r.href=n,r.download=e,r.click(),URL.revokeObjectURL(n)}function t(t,n,r){e(t,new Blob([n],{type:r}))}export{e as n,t};
